@@ -1,0 +1,10 @@
+Reports/
+__pycache__/
+*.pyc
+55
+PY
+except
+for
+letter
+ws.auto_filter.ref
+ws.freeze_panes
